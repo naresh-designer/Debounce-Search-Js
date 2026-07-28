@@ -116,7 +116,8 @@ const handleBtn = async()=>{
 
         listCounterElm.innerHTML = `<p>Pokemon not found.</p>`;
     }
-    
+
+    inputElm.value = ''
 }
 
 btnElm.addEventListener('click',handleBtn)
